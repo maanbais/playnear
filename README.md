@@ -12,6 +12,6 @@ Games, profiles, circles, reports, and feedback are stored in the visitor's brow
 
 ## Deployment
 
-Static HTML, CSS, and JavaScript hosted on Vercel. No dependencies or build step are required.
+Static HTML, CSS, and JavaScript prepared for GitHub Pages. Publish the `main` branch from `/` (the repository root). No dependencies or build step are required; `.nojekyll` serves the files directly.
 
 The supplied HTML is preserved byte-for-byte.
